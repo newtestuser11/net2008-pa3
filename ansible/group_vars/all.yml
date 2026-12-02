@@ -1,0 +1,3 @@
+ansible_python_interpreter: /usr/bin/python3
+page_title: NET2008 PA3 Report
+summary_path: /out/summary.json
